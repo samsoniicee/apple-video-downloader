@@ -108,7 +108,7 @@ Only URLs starting with `https://www.apple.com` are supported. Make sure you're 
 Clone the repo and run the build script. You need Xcode Command Line Tools (`xcode-select --install`).
 
 ```bash
-git clone https://github.com/samosoniicee/apple-video-downloader.git
+git clone https://github.com/samsoniicee/apple-video-downloader.git
 cd apple-video-downloader
 pip3 install Pillow -q   # generates the app icon
 bash build_app.sh
