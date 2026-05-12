@@ -11,7 +11,13 @@ __pycache__/
 *.pyo
 .venv/
 
+# Release artifacts
+*.zip
+
 # macOS
 .DS_Store
 .AppleDouble
 *.icloud
+
+# IDE / Claude
+.claude/
